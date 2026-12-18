@@ -8,6 +8,8 @@ $wgFavicon = "$wgScriptPath/public_assets/main/favicon.ico";
 
 wfLoadExtension( 'SemanticMediaWiki' );
 enableSemantics();
+// Semantic MediaWiki does not store annotations from pages Parsoid parses.
+$wgUseParsoidParser = false;
 $smwgQMaxLimit = 10000;
 $smwgQMaxInlineLimit = 10000;
 
